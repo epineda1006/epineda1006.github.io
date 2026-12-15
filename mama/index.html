@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#EFE7FF">
+<title>¡Feliz cumpleaños, Mamá!</title>
+<meta name="claude:search" content="Una página de cumpleaños en español con tema morado claro, ondas y flores. Tiene un pastel para decorar con fresas, flores y chispitas, velas que se apagan al tocarlas, un jardín donde cada maceta hace crecer una flor con una foto, una presentación de fotos familiares con botones, un juego de memoria con fotos, razones por las que la quieren y una carta de agradecimiento de la familia.">
+<style>
+:root{color-scheme:light;--bg:light-dark(#FAF7FF,#0F0B18);--bg2:light-dark(#EFE7FF,#1A1428);--card:light-dark(#FFFFFF,#251D38);--ink:light-dark(#22183A,#FFFFFF);--dim:light-dark(#5A4E73,#E2DAF2);--acc:light-dark(#6B3FD4,#C4AEFF);--acc2:light-dark(#A98BF0,#8F6FE8);--on:light-dark(#FFFFFF,#150D26);--gold:#FFD84D;--shadow:light-dark(rgba(60,30,120,.16),rgba(0,0,0,.6));--rule:light-dark(rgba(60,30,120,.14),rgba(255,255,255,.22));
+--f:-apple-system,"SF Pro Display",BlinkMacSystemFont,"Helvetica Neue",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#tt{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:20;font-weight:600;font-size:14px;padding:0 16px;min-height:44px;border-radius:99px;border:1.5px solid var(--acc);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:0 4px 14px var(--shadow)}
+header{text-align:center;padding:76px 20px 0;background:linear-gradient(180deg,var(--bg2),var(--bg) 70%)}
+.fdeco{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.fdeco svg{position:absolute;opacity:.55}
+header{position:relative}
+header>*:not(.fdeco){position:relative}
+.wave{display:block;width:100%;height:70px}
+.wave.top{transform:scaleY(-1)}
+.band{background:var(--bg2)}
+.wrap{max-width:1100px;margin:0 auto}
+.date{margin:0;color:var(--acc);font-weight:700;font-size:16px}
+h1{margin:6px 0 10px;font-size:clamp(34px,9vw,50px);line-height:1.05;letter-spacing:-.02em}
+@media(min-width:900px){h1{font-size:46px}}
+.step{margin:14px 0 8px;font-size:20px;font-weight:700;color:var(--acc)}
+.deco{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.chip{min-height:48px;padding:0 20px;border-radius:99px;border:2px solid var(--acc);background:var(--card);color:var(--acc);font-weight:700;font-size:17px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--on)}
+.tp>g{opacity:0;transform:translateY(-14px);transition:opacity .35s,transform .45s cubic-bezier(.2,1.4,.4,1)}
+.tp>g.on{opacity:1;transform:none}
+.hint{margin:0;color:var(--ink);font-size:18px;font-weight:600;min-height:1.6em}
+.cake{position:relative;width:min(84vw,330px);margin:18px auto 6px}
+.cake svg{width:100%;display:block}
+.candle{position:absolute;bottom:52%;width:22%;height:46%;transform:translateX(-50%);border:0;background:none;cursor:pointer;padding:0}
+.flame{transform-origin:50% 100%;animation:fl 1.1s ease-in-out infinite alternate;transition:opacity .35s}
+@keyframes fl{to{transform:scale(.86,1.14)}}
+.off .flame{opacity:0;animation:none}
+.smoke{opacity:0}.off .smoke{animation:sm 1.4s ease-out forwards}
+@keyframes sm{0%{opacity:.7;transform:translateY(0)}100%{opacity:0;transform:translateY(-26px)}}
+#blow,#relight{margin:10px 0 24px}
+.btn{min-height:52px;padding:0 22px;border-radius:99px;border:0;background:var(--acc);color:var(--on);font-weight:700;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--acc);border:1.5px solid var(--acc)}
+#relight{display:none}
+section{padding:40px 18px 20px}
+section>*{max-width:1100px;margin-left:auto;margin-right:auto}
+section.band{padding-bottom:30px}
+h2{margin:0;font-size:28px;letter-spacing:-.01em;text-align:center}
+.sub{margin:4px 0 22px;color:var(--dim);text-align:center}
+.garden{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:640px;margin:0 auto}
+@media(min-width:700px){.garden{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pot{position:relative;border:0;padding:12px 10px 0;border-radius:18px;background:var(--bg2);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:230px;overflow:hidden}
+.pot .ph{width:84%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--card);box-shadow:0 6px 16px var(--shadow);opacity:0;transform:scale(.6);transition:opacity .4s .5s,transform .5s .5s cubic-bezier(.2,1.4,.4,1)}
+.pot .lbl{position:absolute;top:38%;left:0;right:0;font-weight:700;color:var(--acc);font-size:16px;transition:opacity .2s}
+.pot svg{width:70%;margin-top:auto;display:block}
+.pot .stem{transform-origin:50% 100%;transform:scaleY(0);transition:transform .6s cubic-bezier(.2,.8,.3,1)}
+.pot .bloom{transform-box:fill-box;transform-origin:50% 50%;transform:scale(0);transition:transform .5s .45s cubic-bezier(.2,1.5,.4,1)}
+.pot.grown .stem{transform:none}.pot.grown .bloom{transform:none}.pot.grown .ph{opacity:1;transform:none}.pot.grown .lbl{opacity:0}
+.gdone{display:none;text-align:center;font-size:20px;font-weight:700;color:var(--acc);margin:18px 0 0}
+.why{max-width:560px;margin:0 auto;text-align:center}
+.wc{min-height:150px;display:grid;place-items:center;margin:0;padding:26px 22px;border-radius:22px;background:var(--acc);color:var(--on);font-size:24px;font-weight:700;line-height:1.3;box-shadow:0 12px 28px var(--shadow)}
+.wc.pop{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.92);opacity:.4}}
+.wn{color:var(--dim);font-weight:600;margin:12px 0}
+.score{text-align:center;color:var(--dim);margin:-8px 0 14px;font-weight:600}
+.mem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:520px;margin:0 auto}
+@media(min-width:700px){.mem{grid-template-columns:repeat(4,minmax(0,1fr));max-width:640px}}
+.mc{aspect-ratio:1;border:0;padding:0;background:none;cursor:pointer;perspective:700px}
+.mc .in{position:relative;display:block;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+.mc.up .in,.mc.ok .in{transform:rotateY(180deg)}
+.mc .fr,.mc .bk{position:absolute;inset:0;border-radius:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.mc .fr{background:var(--acc);display:grid;place-items:center;color:var(--on);font-size:34px;font-weight:800;box-shadow:0 6px 14px var(--shadow)}
+.mc .bk{transform:rotateY(180deg);background-size:cover;background-position:center}
+.mc.ok .bk{box-shadow:0 0 0 4px var(--gold)}
+#win{display:none;text-align:center;margin:18px 0 0}
+#win p{font-size:20px;font-weight:700;margin:0 0 10px}
+.show{max-width:720px;margin:0 auto}
+.frame{position:relative;aspect-ratio:4/5;max-height:72svh;width:100%;border-radius:20px;overflow:hidden;background:var(--bg2);box-shadow:0 14px 34px var(--shadow)}
+.frame img{width:100%;height:100%;object-fit:contain;display:block;transition:opacity .35s}
+.frame img.fade{opacity:0}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.ctl span{font-weight:700;color:var(--dim)}
+.play{text-align:center;margin:12px 0 18px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px}
+.thumbs button{flex:none;width:68px;height:68px;padding:0;border-radius:10px;overflow:hidden;border:3px solid transparent;cursor:pointer;scroll-snap-align:center;background:none}
+.thumbs button.on{border-color:var(--acc)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+@media(min-width:900px){.frame{aspect-ratio:4/3}}
+.letter{max-width:600px;margin:0 auto;padding:40px 22px 20px;text-align:center}
+.letter h2{color:var(--acc)}
+.letter p{font-size:19px;margin:14px 0}
+.sign{font-weight:700}
+.ph-note{display:block;margin-top:6px;font-size:13px;color:var(--dim);font-style:italic}
+footer{text-align:center;color:var(--dim);font-size:14px;padding:30px 20px calc(40px + env(safe-area-inset-bottom))}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:30}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<button id="tt" type="button">Modo oscuro</button>
+
+<header>
+<div class="fdeco" id="fdeco" aria-hidden="true"></div>
+<p class="date">15 de diciembre</p>
+<h1>¡Feliz cumpleaños, Mamá!</h1>
+<p class="step">Primero, decora tu pastel</p>
+<div class="deco" id="deco">
+<button type="button" class="chip" data-k="fr" aria-pressed="false">Fresas</button>
+<button type="button" class="chip" data-k="fl" aria-pressed="false">Flores</button>
+<button type="button" class="chip" data-k="ch" aria-pressed="false">Chispitas</button>
+</div>
+<div class="cake" id="cake">
+<svg viewBox="0 0 300 230" aria-hidden="true">
+<ellipse cx="150" cy="212" rx="128" ry="12" fill="var(--shadow)"/>
+<rect x="34" y="120" width="232" height="90" rx="14" fill="var(--acc)"/>
+<path d="M34 138c20 0 20 16 39 16s19-16 39-16 19 16 38 16 19-16 39-16 19 16 38 16 19-16 39-16v-10a8 8 0 0 0-8-8H42a8 8 0 0 0-8 8z" fill="#FFFFFF"/>
+<g fill="var(--gold)"><circle cx="70" cy="180" r="5"/><circle cx="115" cy="172" r="5"/><circle cx="150" cy="186" r="5"/><circle cx="190" cy="172" r="5"/><circle cx="232" cy="182" r="5"/></g>
+<g id="tp" class="tp"></g>
+<g id="cs"></g>
+</svg>
+</div>
+<p class="step">Después, apaga las velas</p>
+<p class="hint" id="hint">Toca cada vela para apagarla, o usa el botón</p>
+<button class="btn" id="blow" type="button">Apagar las velas</button>
+<button class="btn ghost" id="relight" type="button">Encender las velas otra vez</button>
+</header>
+
+<section><div>
+<h2>Nuestras fotos</h2>
+<p class="sub">Usa los botones para ver cada foto, o toca una foto pequeña</p>
+<div class="show">
+<div class="frame"><img id="si" alt="Foto de la familia"></div>
+<div class="ctl">
+<button class="btn ghost" id="sp" type="button">Anterior</button>
+<span id="sn" aria-live="polite">1 de 16</span>
+<button class="btn ghost" id="sx" type="button">Siguiente</button>
+</div>
+<p class="play"><button class="btn" id="sa" type="button">Ver todas solas</button></p>
+<div class="thumbs" id="th"></div>
+</div>
+</div></section>
+
+<section><div>
+<h2>Tu jardín</h2>
+<p class="sub">Toca cada maceta para que crezca una flor</p>
+<div class="garden" id="gd"></div>
+<p class="gdone" id="gdone">¡Tu jardín está lleno de flores!</p>
+</div></section>
+<section><div>
+<h2>Razones por las que te queremos</h2>
+<p class="sub">Toca el botón para ver la siguiente razón</p>
+<div class="why">
+<p class="wc" id="wc" aria-live="polite"></p>
+<p class="wn" id="wn"></p>
+<button class="btn" id="wb" type="button">Ver otra razón</button>
+</div>
+</div></section>
+<svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C180 20 360 20 540 60s360 70 540 30 270-60 360-50v90H0z" fill="var(--acc2)" opacity=".45"/><path d="M0 90c200-40 380-30 560 0s380 40 560 5 230-40 320-30v55H0z" fill="var(--bg2)"/></svg>
+<section class="band"><div>
+<h2>Juego de memoria</h2>
+<p class="sub">Toca dos cartas para voltearlas. Si son la misma foto, se quedan abiertas. Encuentra las 6 parejas.</p>
+<p class="score" id="score">Intentos: 0</p>
+<div class="mem" id="mem"></div>
+<div id="win"><p id="wint"></p></div>
+<p style="text-align:center;margin:16px 0 0"><button class="btn ghost" id="again" type="button">Empezar de nuevo</button></p>
+</div></section>
+<svg class="wave top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C180 20 360 20 540 60s360 70 540 30 270-60 360-50v90H0z" fill="var(--acc2)" opacity=".45"/><path d="M0 90c200-40 380-30 560 0s380 40 560 5 230-40 320-30v55H0z" fill="var(--bg2)"/></svg>
+
+<div class="letter">
+<h2>Para ti, Mamá</h2>
+<p>Queremos que sepas lo mucho que significas para nosotros.</p>
+<p>Todo lo que haces lo apreciamos muchísimo. Tal vez no te lo decimos todos los días, pero de verdad agradecemos todo lo que haces en la casa y cómo nos ayudas con nuestras citas.</p>
+<p class="sign">Con mucho cariño,<br>tu familia</p>
+</div>
+<footer>Hecho con cariño por Eric</footer>
+
+<canvas id="cf"></canvas>
+
+<script>{
+const $=s=>document.getElementById(s),P=n=>`img/p${String(n).padStart(2,'0')}.jpg`;
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* tema claro / oscuro */
+const r=document.documentElement,tt=$('tt'),K='mama-theme';
+try{const s=localStorage.getItem(K);if(s)r.dataset.theme=s}catch(e){}
+if(!r.dataset.theme)r.dataset.theme='light';
+const cur=()=>r.dataset.theme;
+const lab=()=>{tt.textContent=cur()==='dark'?'Modo claro':'Modo oscuro'};
+tt.onclick=()=>{r.dataset.theme=cur()==='dark'?'light':'dark';try{localStorage.setItem(K,r.dataset.theme)}catch(e){}lab()};lab();
+
+/* confeti */
+const cv=$('cf'),cx=cv.getContext('2d');
+function confetti(){if(rm)return;cv.width=innerWidth;cv.height=innerHeight;const cs=['#FF85B0','#FFD84D','#7AD7FF','#B6F09C','#FFFFFF','#C92A62'];
+const ps=Array.from({length:160},()=>({x:innerWidth/2+(Math.random()-.5)*80,y:innerHeight*.35,vx:(Math.random()-.5)*13,vy:Math.random()*-13-3,c:cs[Math.random()*6|0],s:Math.random()*7+4,a:Math.random()*6}));let t=0;
+(function f(){cx.clearRect(0,0,cv.width,cv.height);for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.vy+=.33;p.vx*=.99;p.a+=.12;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()}if(++t<170)requestAnimationFrame(f);else cx.clearRect(0,0,cv.width,cv.height)})()}
+
+/* pastel y velas */
+const xs=[90,150,210],cake=$('cake'),hint=$('hint');
+$('cs').innerHTML=xs.map(x=>`<g class="cd"><rect x="${x-7}" y="66" width="14" height="56" rx="4" fill="${x===150?'var(--gold)':'#7AD7FF'}"/><rect x="${x-1}" y="58" width="2" height="9" fill="#555"/><path class="flame" d="M${x} 30c11 13 9 26 0 26s-11-13 0-26z" fill="#FF9F1C"/><path class="flame" d="M${x} 41c5 6 4 12 0 12s-5-6 0-12z" fill="#FFE27A"/><circle class="smoke" cx="${x}" cy="48" r="6" fill="#BBB"/></g>`).join('');
+const gs=[...document.querySelectorAll('#cs .cd')];
+cake.insertAdjacentHTML('beforeend',xs.map((x,i)=>`<button class="candle" type="button" data-i="${i}" style="left:${x/3}%" aria-label="Apagar vela ${i+1}"></button>`).join(''));
+cake.onclick=e=>{const b=e.target.closest('.candle');if(!b)return;gs[b.dataset.i].classList.add('off');const left=gs.filter(g=>!g.classList.contains('off')).length;
+if(left){hint.textContent=left===1?'¡Falta una vela!':'¡Faltan '+left+' velas!'}else{hint.textContent='¡Pide un deseo!';$('relight').style.display='inline-block';$('blow').style.display='none';confetti()}};
+$('blow').onclick=()=>{gs.forEach(g=>g.classList.add('off'));hint.textContent='¡Pide un deseo!';$('relight').style.display='inline-block';$('blow').style.display='none';confetti()};
+$('relight').onclick=()=>{gs.forEach(g=>g.classList.remove('off'));hint.textContent='Toca cada vela para apagarla, o usa el botón';$('blow').style.display='inline-block';$('relight').style.display='none'};
+
+
+/* flores (dibujo) */
+const fl=(x,y,r,c)=>`<g>${[0,72,144,216,288].map(a=>`<circle cx="${x+Math.cos(a*Math.PI/180)*r}" cy="${y+Math.sin(a*Math.PI/180)*r}" r="${r*.78}" fill="${c}"/>`).join('')}<circle cx="${x}" cy="${y}" r="${r*.6}" fill="#FFD84D"/></g>`;
+$('fdeco').innerHTML=[[6,12,40,'#C4AEFF'],[88,8,34,'#F6A6D8'],[4,62,28,'#F6A6D8'],[90,58,44,'#A98BF0'],[78,86,24,'#C4AEFF'],[14,88,30,'#A98BF0']].map(([l,t,z,c])=>`<svg style="left:${l}%;top:${t}%;width:${z}px" viewBox="0 0 40 40">${fl(20,20,8,c)}</svg>`).join('');
+
+/* decorar el pastel */
+const tops={fr:[70,108,150,192,230].map(x=>`<g><path d="M${x-9} 112q9-10 18 0q0 16-9 18q-9-2-9-18z" fill="#E8344E"/><path d="M${x-6} 110l6-5 6 5z" fill="#3FA34D"/></g>`).join(''),
+fl:[55,100,150,200,245].map((x,i)=>fl(x,i%2?178:166,7,['#F6A6D8','#FFFFFF','#C4AEFF'][i%3])).join(''),
+ch:Array.from({length:26},(_,i)=>`<rect x="${44+(i*37)%212}" y="${126+(i*13)%22}" width="9" height="3" rx="1.5" fill="${['#FFD84D','#7AD7FF','#F6A6D8','#B6F09C'][i%4]}" transform="rotate(${(i*47)%180} ${48+(i*37)%212} ${127+(i*13)%22})"/>`).join('')};
+$('tp').innerHTML=['ch','fl','fr'].map(k=>`<g data-k="${k}">${tops[k]}</g>`).join('');
+$('deco').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);$('tp').querySelector(`[data-k="${b.dataset.k}"]`).classList.toggle('on',on)};
+
+/* jardín */
+const gp=[5,16,7,10,12,14],pc=['#F6A6D8','#C4AEFF','#FFB27A','#F6A6D8','#A98BF0','#FF85B0'];let grown=0;
+$('gd').innerHTML=gp.map((n,i)=>`<button class="pot" type="button" aria-label="Plantar flor ${i+1}"><img class="ph" alt="" loading="lazy" src="${P(n)}"><span class="lbl">Toca aquí</span><svg viewBox="0 0 100 90"><g class="stem"><path d="M50 70V30" stroke="#3FA34D" stroke-width="4"/><path d="M50 52q-14-4-18-14q14 0 18 10z" fill="#3FA34D"/></g><g class="bloom">${fl(50,26,9,pc[i])}</g><path d="M28 66h44l-5 22H33z" fill="#A0522D"/><rect x="25" y="62" width="50" height="8" rx="3" fill="#B8653A"/></svg></button>`).join('');
+$('gd').onclick=e=>{const p=e.target.closest('.pot');if(!p||p.classList.contains('grown'))return;p.classList.add('grown');p.setAttribute('aria-label','Flor plantada');if(++grown===6){$('gdone').style.display='block';confetti()}};
+
+
+/* razones */
+const why=['Porque te levantas temprano para ayudarme a alistarme para el trabajo y la escuela.','Por tu comida y tus pasteles tan ricos.','Porque siempre te aseguras de que lleve mi almuerzo.','Por todo lo que haces en la casa.','Por tu paciencia.','Porque siempre nos ayudas con nuestras citas.','Porque has crecido mucho como persona.','Por tu amor por las flores.'];let wi=0;
+const wshow=()=>{const c=$('wc');c.textContent=why[wi];c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');$('wn').textContent='Razón '+(wi+1)+' de '+why.length};
+$('wb').onclick=()=>{wi=(wi+1)%why.length;wshow()};wshow();
+
+/* juego de memoria */
+const mem=$('mem'),score=$('score');let first=null,lock=false,tries=0,found=0;
+function deal(){const ps=[1,4,6,8,11,13];const d=[...ps,...ps];for(let i=d.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[d[i],d[j]]=[d[j],d[i]]}
+mem.innerHTML=d.map(n=>`<button class="mc" type="button" data-n="${n}" aria-label="Carta"><span class="in"><span class="fr">?</span><span class="bk" style="background-image:url(${P(n)})"></span></span></button>`).join('');
+first=null;lock=false;tries=0;found=0;score.textContent='Intentos: 0';$('win').style.display='none'}
+mem.onclick=e=>{const c=e.target.closest('.mc');if(!c||lock||c===first||c.classList.contains('ok'))return;c.classList.add('up');
+if(!first){first=c;return}tries++;score.textContent='Intentos: '+tries;
+if(first.dataset.n===c.dataset.n){first.classList.add('ok');c.classList.add('ok');first=null;if(++found===6){$('wint').textContent='¡Lo lograste en '+tries+' intentos!';$('win').style.display='block';confetti()}}
+else{lock=true;const a=first;first=null;setTimeout(()=>{a.classList.remove('up');c.classList.remove('up');lock=false},rm?600:900)}};
+$('again').onclick=deal;deal();
+
+/* fotos */
+const order=[1,12,3,9,16,5,2,14,7,10,6,4,8,11,13,15],si=$('si'),sn=$('sn'),th=$('th'),sa=$('sa');let li=0,auto=0;
+th.innerHTML=order.map((n,i)=>`<button type="button" data-i="${i}" aria-label="Foto ${i+1}"><img loading="lazy" alt="" src="${P(n)}"></button>`).join('');
+const tb=[...th.children];
+function show(i){li=(i+order.length)%order.length;si.classList.add('fade');setTimeout(()=>{si.src=P(order[li]);si.classList.remove('fade')},rm?0:180);sn.textContent=(li+1)+' de '+order.length;tb.forEach((b,j)=>b.classList.toggle('on',j===li));th.scrollTo({left:tb[li].offsetLeft-th.clientWidth/2+34,behavior:rm?'auto':'smooth'})}
+function stop(){clearInterval(auto);auto=0;sa.textContent='Ver todas solas'}
+$('sp').onclick=()=>{stop();show(li-1)};$('sx').onclick=()=>{stop();show(li+1)};
+th.onclick=e=>{const b=e.target.closest('button');if(b){stop();show(+b.dataset.i)}};
+sa.onclick=()=>{if(auto)return stop();sa.textContent='Pausar';show(li+1);auto=setInterval(()=>show(li+1),3500)};
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){stop();show(li-1)}if(e.key==='ArrowRight'){stop();show(li+1)}});
+si.src=P(order[0]);tb[0].classList.add('on');
+
+}</script>
+</body></html>
